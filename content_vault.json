@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-11-30T13:35:30.007861+00:00"
+    "last_updated": "2026-12-01T21:01:25.001595+00:00"
   },
-  "current_day": 59,
+  "current_day": 64,
   "completed_days": [
     {
       "day_number": 1,
@@ -415,6 +415,16 @@
       "day_number": 58,
       "topic": "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision (Volume 8)",
       "timestamp": "2026-11-30T13:35:30.007851+00:00"
+    },
+    {
+      "day_number": 63,
+      "topic": "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision (Volume 8)",
+      "timestamp": "2026-12-01T21:01:25.000693+00:00"
+    },
+    {
+      "day_number": 63,
+      "topic": "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision (Volume 8)",
+      "timestamp": "2026-12-01T21:01:25.001589+00:00"
     }
   ],
   "past_topics": [
@@ -456,7 +466,8 @@
     "BigQuery SQL Data Warehouse: Session Reconstruction Blueprint for Enterprise Data Precision (Volume 7)",
     "Overriding Safari ITP 24-Hour Cookie Capping: Architecting Server-Side HTTP-Only FPID Cookie Injection in sGTM",
     "Safari ITP Neutralization: Cloudflare Worker Edge Proxying for 2-Year Cookie Persistence",
-    "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision (Volume 8)"
+    "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision (Volume 8)",
+    "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision (Volume 8)"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -492,7 +503,8 @@
     "Reconstructing GA4 Sessions in BigQuery",
     "Bypassing Safari ITP 24-Hour Cookie Capping",
     "Safari ITP Neutralization: Cloudflare Worker Edge Proxying for 2-Year Cookie Persistence",
-    "AWS ECS & Cloud Run sGTM Proxying Blueprint"
+    "AWS ECS & Cloud Run sGTM Proxying Blueprint",
+    "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision..."
   ],
   "burned_angles": [
     "Why Mainstream Inbound Lead Forms Are Burning SaaS Cash"
@@ -838,6 +850,16 @@
       "linkedin_urn": "urn:li:share:error_1796045675",
       "meta_id": "105656909238175_1020623031080701",
       "instagram_id": "18084766481447636"
+    },
+    {
+      "post_id": "POST_63_1796158885",
+      "timestamp": "2026-12-01T21:01:25.000704+00:00",
+      "day_number": 63,
+      "topic": "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision (Volume 8)",
+      "hook_used": "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision...",
+      "linkedin_urn": "urn:li:share:error_1796158813",
+      "meta_id": "105656909238175_1022063690936635",
+      "instagram_id": "18010524266791476"
     }
   ]
 }
