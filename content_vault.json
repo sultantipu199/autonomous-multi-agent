@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-12-03T02:17:29.573787+00:00"
+    "last_updated": "2026-12-04T04:17:02.935436+00:00"
   },
-  "current_day": 65,
+  "current_day": 67,
   "completed_days": [
     {
       "day_number": 1,
@@ -435,6 +435,16 @@
       "day_number": 64,
       "topic": "⚡ sGTM + GCP Firestore: Server-Side Hashed PII Injection for 95%+ Google Ads Enhanced Conversion Match Rates",
       "timestamp": "2026-12-03T02:17:29.573778+00:00"
+    },
+    {
+      "day_number": 66,
+      "topic": "Deterministic Cross-Domain Server-Side Linker Engine: Eliminating Safari ITP Linker Stripping via Edge KV Session Hydration",
+      "timestamp": "2026-12-04T04:17:02.934043+00:00"
+    },
+    {
+      "day_number": 66,
+      "topic": "Deterministic Cross-Domain Server-Side Linker Engine: Eliminating Safari ITP Linker Stripping via Edge KV Session Hydration",
+      "timestamp": "2026-12-04T04:17:02.935427+00:00"
     }
   ],
   "past_topics": [
@@ -478,7 +488,8 @@
     "Safari ITP Neutralization: Cloudflare Worker Edge Proxying for 2-Year Cookie Persistence",
     "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision (Volume 8)",
     "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision (Volume 8)",
-    "⚡ sGTM + GCP Firestore: Server-Side Hashed PII Injection for 95%+ Google Ads Enhanced Conversion Match Rates"
+    "⚡ sGTM + GCP Firestore: Server-Side Hashed PII Injection for 95%+ Google Ads Enhanced Conversion Match Rates",
+    "Deterministic Cross-Domain Server-Side Linker Engine: Eliminating Safari ITP Linker Stripping via Edge KV Session Hydration"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -516,7 +527,8 @@
     "Safari ITP Neutralization: Cloudflare Worker Edge Proxying for 2-Year Cookie Persistence",
     "AWS ECS & Cloud Run sGTM Proxying Blueprint",
     "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision...",
-    "⚡ sGTM + GCP Firestore: 95%+ Enhanced Conversion Match Rates"
+    "⚡ sGTM + GCP Firestore: 95%+ Enhanced Conversion Match Rates",
+    "Safari ITP Strips Your Linker Parameters"
   ],
   "burned_angles": [
     "Why Mainstream Inbound Lead Forms Are Burning SaaS Cash"
@@ -882,6 +894,16 @@
       "linkedin_urn": "urn:li:share:error_1796264197",
       "meta_id": "105656909238175_1023294134146924",
       "instagram_id": "17970167115228397"
+    },
+    {
+      "post_id": "POST_66_1796357822",
+      "timestamp": "2026-12-04T04:17:02.934060+00:00",
+      "day_number": 66,
+      "topic": "Deterministic Cross-Domain Server-Side Linker Engine: Eliminating Safari ITP Linker Stripping via Edge KV Session Hydration",
+      "hook_used": "Safari ITP Strips Your Linker Parameters",
+      "linkedin_urn": "urn:li:share:error_1796357781",
+      "meta_id": "105656909238175_1024397887369882",
+      "instagram_id": "18090429986710101"
     }
   ]
 }
