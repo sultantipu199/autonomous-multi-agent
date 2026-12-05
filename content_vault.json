@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-12-04T04:17:02.935436+00:00"
+    "last_updated": "2026-12-05T11:54:58.272117+00:00"
   },
-  "current_day": 67,
+  "current_day": 68,
   "completed_days": [
     {
       "day_number": 1,
@@ -445,6 +445,16 @@
       "day_number": 66,
       "topic": "Deterministic Cross-Domain Server-Side Linker Engine: Eliminating Safari ITP Linker Stripping via Edge KV Session Hydration",
       "timestamp": "2026-12-04T04:17:02.935427+00:00"
+    },
+    {
+      "day_number": 67,
+      "topic": "GA4 BigQuery Raw Data Pipeline: Eliminating (not set) Traffic & Reconstructing Broken Session Attribution via SQL Window Functions",
+      "timestamp": "2026-12-05T11:54:58.269812+00:00"
+    },
+    {
+      "day_number": 67,
+      "topic": "GA4 BigQuery Raw Data Pipeline: Eliminating (not set) Traffic & Reconstructing Broken Session Attribution via SQL Window Functions",
+      "timestamp": "2026-12-05T11:54:58.272106+00:00"
     }
   ],
   "past_topics": [
@@ -489,7 +499,8 @@
     "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision (Volume 8)",
     "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision (Volume 8)",
     "⚡ sGTM + GCP Firestore: Server-Side Hashed PII Injection for 95%+ Google Ads Enhanced Conversion Match Rates",
-    "Deterministic Cross-Domain Server-Side Linker Engine: Eliminating Safari ITP Linker Stripping via Edge KV Session Hydration"
+    "Deterministic Cross-Domain Server-Side Linker Engine: Eliminating Safari ITP Linker Stripping via Edge KV Session Hydration",
+    "GA4 BigQuery Raw Data Pipeline: Eliminating (not set) Traffic & Reconstructing Broken Session Attribution via SQL Window Functions"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -528,7 +539,8 @@
     "AWS ECS & Cloud Run sGTM Proxying Blueprint",
     "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision...",
     "⚡ sGTM + GCP Firestore: 95%+ Enhanced Conversion Match Rates",
-    "Safari ITP Strips Your Linker Parameters"
+    "Safari ITP Strips Your Linker Parameters",
+    "Eliminating (not set) Traffic in GA4 via BigQuery SQL"
   ],
   "burned_angles": [
     "Why Mainstream Inbound Lead Forms Are Burning SaaS Cash"
@@ -904,6 +916,16 @@
       "linkedin_urn": "urn:li:share:error_1796357781",
       "meta_id": "105656909238175_1024397887369882",
       "instagram_id": "18090429986710101"
+    },
+    {
+      "post_id": "POST_67_1796471698",
+      "timestamp": "2026-12-05T11:54:58.269831+00:00",
+      "day_number": 67,
+      "topic": "GA4 BigQuery Raw Data Pipeline: Eliminating (not set) Traffic & Reconstructing Broken Session Attribution via SQL Window Functions",
+      "hook_used": "Eliminating (not set) Traffic in GA4 via BigQuery SQL",
+      "linkedin_urn": "urn:li:share:error_1796471651",
+      "meta_id": "105656909238175_1025806317229039",
+      "instagram_id": "18156517324556595"
     }
   ]
 }
