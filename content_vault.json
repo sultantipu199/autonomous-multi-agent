@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-12-05T11:54:58.272117+00:00"
+    "last_updated": "2026-12-06T11:55:14.557839+00:00"
   },
-  "current_day": 68,
+  "current_day": 69,
   "completed_days": [
     {
       "day_number": 1,
@@ -455,6 +455,16 @@
       "day_number": 67,
       "topic": "GA4 BigQuery Raw Data Pipeline: Eliminating (not set) Traffic & Reconstructing Broken Session Attribution via SQL Window Functions",
       "timestamp": "2026-12-05T11:54:58.272106+00:00"
+    },
+    {
+      "day_number": 68,
+      "topic": "GA4 BigQuery Raw Export: Reconstructing Non-Consented User Journeys from Consent Mode v2 Pings",
+      "timestamp": "2026-12-06T11:55:14.556484+00:00"
+    },
+    {
+      "day_number": 68,
+      "topic": "GA4 BigQuery Raw Export: Reconstructing Non-Consented User Journeys from Consent Mode v2 Pings",
+      "timestamp": "2026-12-06T11:55:14.557830+00:00"
     }
   ],
   "past_topics": [
@@ -500,7 +510,8 @@
     "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision (Volume 8)",
     "⚡ sGTM + GCP Firestore: Server-Side Hashed PII Injection for 95%+ Google Ads Enhanced Conversion Match Rates",
     "Deterministic Cross-Domain Server-Side Linker Engine: Eliminating Safari ITP Linker Stripping via Edge KV Session Hydration",
-    "GA4 BigQuery Raw Data Pipeline: Eliminating (not set) Traffic & Reconstructing Broken Session Attribution via SQL Window Functions"
+    "GA4 BigQuery Raw Data Pipeline: Eliminating (not set) Traffic & Reconstructing Broken Session Attribution via SQL Window Functions",
+    "GA4 BigQuery Raw Export: Reconstructing Non-Consented User Journeys from Consent Mode v2 Pings"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -540,7 +551,8 @@
     "Shopify Web Pixels API: SSR Hydration Handshake Blueprint for Enterprise Data Precision...",
     "⚡ sGTM + GCP Firestore: 95%+ Enhanced Conversion Match Rates",
     "Safari ITP Strips Your Linker Parameters",
-    "Eliminating (not set) Traffic in GA4 via BigQuery SQL"
+    "Eliminating (not set) Traffic in GA4 via BigQuery SQL",
+    "Reconstructing Non-Consented GA4 Journeys in BigQuery"
   ],
   "burned_angles": [
     "Why Mainstream Inbound Lead Forms Are Burning SaaS Cash"
@@ -926,6 +938,16 @@
       "linkedin_urn": "urn:li:share:error_1796471651",
       "meta_id": "105656909238175_1025806317229039",
       "instagram_id": "18156517324556595"
+    },
+    {
+      "post_id": "POST_68_1796558114",
+      "timestamp": "2026-12-06T11:55:14.556499+00:00",
+      "day_number": 68,
+      "topic": "GA4 BigQuery Raw Export: Reconstructing Non-Consented User Journeys from Consent Mode v2 Pings",
+      "hook_used": "Reconstructing Non-Consented GA4 Journeys in BigQuery",
+      "linkedin_urn": "urn:li:share:error_1796558062",
+      "meta_id": "105656909238175_1026937747115896",
+      "instagram_id": "18114197294106669"
     }
   ]
 }
