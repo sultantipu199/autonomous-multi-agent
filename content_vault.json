@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-12-07T13:19:04.031088+00:00"
+    "last_updated": "2026-12-08T14:23:49.317352+00:00"
   },
-  "current_day": 70,
+  "current_day": 71,
   "completed_days": [
     {
       "day_number": 1,
@@ -475,6 +475,16 @@
       "day_number": 69,
       "topic": "Server-Side Consent Mode V2 Architecture: Zero-PII Signal Redaction & Synthetic Modeling Optimization in sGTM",
       "timestamp": "2026-12-07T13:19:04.031076+00:00"
+    },
+    {
+      "day_number": 70,
+      "topic": "🚀 GA4 BigQuery SQL Pipeline: Fractional Markov Chain Attribution & Dynamic LTV Signal Injection into Meta CAPI & Google Ads",
+      "timestamp": "2026-12-08T14:23:49.315544+00:00"
+    },
+    {
+      "day_number": 70,
+      "topic": "🚀 GA4 BigQuery SQL Pipeline: Fractional Markov Chain Attribution & Dynamic LTV Signal Injection into Meta CAPI & Google Ads",
+      "timestamp": "2026-12-08T14:23:49.317342+00:00"
     }
   ],
   "past_topics": [
@@ -522,7 +532,8 @@
     "Deterministic Cross-Domain Server-Side Linker Engine: Eliminating Safari ITP Linker Stripping via Edge KV Session Hydration",
     "GA4 BigQuery Raw Data Pipeline: Eliminating (not set) Traffic & Reconstructing Broken Session Attribution via SQL Window Functions",
     "GA4 BigQuery Raw Export: Reconstructing Non-Consented User Journeys from Consent Mode v2 Pings",
-    "Server-Side Consent Mode V2 Architecture: Zero-PII Signal Redaction & Synthetic Modeling Optimization in sGTM"
+    "Server-Side Consent Mode V2 Architecture: Zero-PII Signal Redaction & Synthetic Modeling Optimization in sGTM",
+    "🚀 GA4 BigQuery SQL Pipeline: Fractional Markov Chain Attribution & Dynamic LTV Signal Injection into Meta CAPI & Google Ads"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -564,7 +575,8 @@
     "Safari ITP Strips Your Linker Parameters",
     "Eliminating (not set) Traffic in GA4 via BigQuery SQL",
     "Reconstructing Non-Consented GA4 Journeys in BigQuery",
-    "Server-Side Consent Mode V2 Architecture"
+    "Server-Side Consent Mode V2 Architecture",
+    "GA4 BigQuery SQL: Fractional Markov Attribution & Dynamic LTV Injection"
   ],
   "burned_angles": [
     "Why Mainstream Inbound Lead Forms Are Burning SaaS Cash"
@@ -970,6 +982,16 @@
       "linkedin_urn": "urn:li:share:error_1796649502",
       "meta_id": "105656909238175_1028134893662848",
       "instagram_id": "18133632839490125"
+    },
+    {
+      "post_id": "POST_70_1796739829",
+      "timestamp": "2026-12-08T14:23:49.315567+00:00",
+      "day_number": 70,
+      "topic": "🚀 GA4 BigQuery SQL Pipeline: Fractional Markov Chain Attribution & Dynamic LTV Signal Injection into Meta CAPI & Google Ads",
+      "hook_used": "GA4 BigQuery SQL: Fractional Markov Attribution & Dynamic LTV Injection",
+      "linkedin_urn": "urn:li:share:error_1796739779",
+      "meta_id": "105656909238175_1029310080211996",
+      "instagram_id": "18167215402532394"
     }
   ]
 }
