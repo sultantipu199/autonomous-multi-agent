@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-12-09T16:39:02.790936+00:00"
+    "last_updated": "2026-12-10T18:12:29.008869+00:00"
   },
-  "current_day": 72,
+  "current_day": 76,
   "completed_days": [
     {
       "day_number": 1,
@@ -495,6 +495,16 @@
       "day_number": 71,
       "topic": "🚀 Zero-Trust PII Sanitization: Building an Automated Server-Side Edge Hashing Engine in sGTM",
       "timestamp": "2026-12-09T16:39:02.790929+00:00"
+    },
+    {
+      "day_number": 75,
+      "topic": "sGTM Real-Time Bot Signal Gating Engine: Stop Smart Bidding Algorithm Poisoning",
+      "timestamp": "2026-12-10T18:12:29.007547+00:00"
+    },
+    {
+      "day_number": 75,
+      "topic": "sGTM Real-Time Bot Signal Gating Engine: Stop Smart Bidding Algorithm Poisoning",
+      "timestamp": "2026-12-10T18:12:29.008861+00:00"
     }
   ],
   "past_topics": [
@@ -544,7 +554,8 @@
     "GA4 BigQuery Raw Export: Reconstructing Non-Consented User Journeys from Consent Mode v2 Pings",
     "Server-Side Consent Mode V2 Architecture: Zero-PII Signal Redaction & Synthetic Modeling Optimization in sGTM",
     "🚀 GA4 BigQuery SQL Pipeline: Fractional Markov Chain Attribution & Dynamic LTV Signal Injection into Meta CAPI & Google Ads",
-    "🚀 Zero-Trust PII Sanitization: Building an Automated Server-Side Edge Hashing Engine in sGTM"
+    "🚀 Zero-Trust PII Sanitization: Building an Automated Server-Side Edge Hashing Engine in sGTM",
+    "sGTM Real-Time Bot Signal Gating Engine: Stop Smart Bidding Algorithm Poisoning"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -588,7 +599,8 @@
     "Reconstructing Non-Consented GA4 Journeys in BigQuery",
     "Server-Side Consent Mode V2 Architecture",
     "GA4 BigQuery SQL: Fractional Markov Attribution & Dynamic LTV Injection",
-    "🚀 Zero-Trust PII Sanitization: Building an Automated Server-Side Edge Hashing Engine in sGTM"
+    "🚀 Zero-Trust PII Sanitization: Building an Automated Server-Side Edge Hashing Engine in sGTM",
+    "sGTM Real-Time Bot Signal Gating Engine"
   ],
   "burned_angles": [
     "Why Mainstream Inbound Lead Forms Are Burning SaaS Cash"
@@ -1014,6 +1026,16 @@
       "linkedin_urn": "urn:li:share:error_1796834289",
       "meta_id": "105656909238175_1030533746756296",
       "instagram_id": "18205642939384305"
+    },
+    {
+      "post_id": "POST_75_1796926349",
+      "timestamp": "2026-12-10T18:12:29.007569+00:00",
+      "day_number": 75,
+      "topic": "sGTM Real-Time Bot Signal Gating Engine: Stop Smart Bidding Algorithm Poisoning",
+      "hook_used": "sGTM Real-Time Bot Signal Gating Engine",
+      "linkedin_urn": "urn:li:share:error_1796926309",
+      "meta_id": "105656909238175_1031666636643007",
+      "instagram_id": "18384417358212912"
     }
   ]
 }
