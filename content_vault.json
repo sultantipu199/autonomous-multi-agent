@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-12-11T19:30:43.790679+00:00"
+    "last_updated": "2026-12-12T18:08:56.411671+00:00"
   },
-  "current_day": 77,
+  "current_day": 79,
   "completed_days": [
     {
       "day_number": 1,
@@ -515,6 +515,16 @@
       "day_number": 76,
       "topic": "🚀 Server-Side Profit Margin Enrichment: Secrecy-First Value-Based Bidding for Meta CAPI & Google Ads",
       "timestamp": "2026-12-11T19:30:43.790670+00:00"
+    },
+    {
+      "day_number": 78,
+      "topic": "🚀 Smart Bidding Poisoning: Server-Side Bot Neutralization Engine in SGTM to Protect Meta Lattice & Google tROAS",
+      "timestamp": "2026-12-12T18:08:56.410249+00:00"
+    },
+    {
+      "day_number": 78,
+      "topic": "🚀 Smart Bidding Poisoning: Server-Side Bot Neutralization Engine in SGTM to Protect Meta Lattice & Google tROAS",
+      "timestamp": "2026-12-12T18:08:56.411663+00:00"
     }
   ],
   "past_topics": [
@@ -566,7 +576,8 @@
     "🚀 GA4 BigQuery SQL Pipeline: Fractional Markov Chain Attribution & Dynamic LTV Signal Injection into Meta CAPI & Google Ads",
     "🚀 Zero-Trust PII Sanitization: Building an Automated Server-Side Edge Hashing Engine in sGTM",
     "sGTM Real-Time Bot Signal Gating Engine: Stop Smart Bidding Algorithm Poisoning",
-    "🚀 Server-Side Profit Margin Enrichment: Secrecy-First Value-Based Bidding for Meta CAPI & Google Ads"
+    "🚀 Server-Side Profit Margin Enrichment: Secrecy-First Value-Based Bidding for Meta CAPI & Google Ads",
+    "🚀 Smart Bidding Poisoning: Server-Side Bot Neutralization Engine in SGTM to Protect Meta Lattice & Google tROAS"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -612,7 +623,8 @@
     "GA4 BigQuery SQL: Fractional Markov Attribution & Dynamic LTV Injection",
     "🚀 Zero-Trust PII Sanitization: Building an Automated Server-Side Edge Hashing Engine in sGTM",
     "sGTM Real-Time Bot Signal Gating Engine",
-    "Server-Side Profit Margin Enrichment"
+    "Server-Side Profit Margin Enrichment",
+    "Smart Bidding Poisoning: Neutralizing Bots in sGTM"
   ],
   "burned_angles": [
     "Why Mainstream Inbound Lead Forms Are Burning SaaS Cash"
@@ -1058,6 +1070,16 @@
       "linkedin_urn": "urn:li:share:error_1797017394",
       "meta_id": "105656909238175_1032812549861749",
       "instagram_id": "18132146474476371"
+    },
+    {
+      "post_id": "POST_78_1797098936",
+      "timestamp": "2026-12-12T18:08:56.410265+00:00",
+      "day_number": 78,
+      "topic": "🚀 Smart Bidding Poisoning: Server-Side Bot Neutralization Engine in SGTM to Protect Meta Lattice & Google tROAS",
+      "hook_used": "Smart Bidding Poisoning: Neutralizing Bots in sGTM",
+      "linkedin_urn": "urn:li:share:error_1797098888",
+      "meta_id": "105656909238175_1033874973088840",
+      "instagram_id": "17956147326053482"
     }
   ]
 }
