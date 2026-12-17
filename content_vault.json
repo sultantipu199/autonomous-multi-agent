@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-12-16T14:40:17.247119+00:00"
+    "last_updated": "2026-12-17T09:48:36.103872+00:00"
   },
-  "current_day": 109,
+  "current_day": 150,
   "completed_days": [
     {
       "day_number": 1,
@@ -565,6 +565,16 @@
       "day_number": 108,
       "topic": "High-Ticket CRM-to-Meta CAPI Pipeline: Eliminating Low-Quality Lead Bidding via Downstream Signal Injection",
       "timestamp": "2026-12-16T14:40:17.247110+00:00"
+    },
+    {
+      "day_number": 149,
+      "topic": "TikTok Events API & Snap CAPI: Unified Fan-Out Blueprint for Enterprise Data Precision (Volume 29)",
+      "timestamp": "2026-12-17T09:48:36.102194+00:00"
+    },
+    {
+      "day_number": 149,
+      "topic": "TikTok Events API & Snap CAPI: Unified Fan-Out Blueprint for Enterprise Data Precision (Volume 29)",
+      "timestamp": "2026-12-17T09:48:36.103863+00:00"
     }
   ],
   "past_topics": [
@@ -621,7 +631,8 @@
     "🚀 Meta CAPI Predictive LTV Signal Engine: Server-Side Real-Time Firestore Data Enrichment for Value-Based Bidding",
     "LocalStorage & SHA-256 Hashing Engine: ID Graph Matching Blueprint for Enterprise Data Precision (Volume 10)",
     "Google Ads Offline Conversion Imports (OCI): WBRAID/GBRAID Ingestion Architecture for High-Ticket Pipelines",
-    "High-Ticket CRM-to-Meta CAPI Pipeline: Eliminating Low-Quality Lead Bidding via Downstream Signal Injection"
+    "High-Ticket CRM-to-Meta CAPI Pipeline: Eliminating Low-Quality Lead Bidding via Downstream Signal Injection",
+    "TikTok Events API & Snap CAPI: Unified Fan-Out Blueprint for Enterprise Data Precision (Volume 29)"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -1168,6 +1179,16 @@
       "linkedin_urn": "urn:li:share:error_1797431966",
       "meta_id": "105656909238175_1038212472655090",
       "instagram_id": "18120152138111214"
+    },
+    {
+      "post_id": "POST_149_1797500916",
+      "timestamp": "2026-12-17T09:48:36.102212+00:00",
+      "day_number": 149,
+      "topic": "TikTok Events API & Snap CAPI: Unified Fan-Out Blueprint for Enterprise Data Precision (Volume 29)",
+      "hook_used": "TikTok Events API & Snap CAPI: Unified Fan-Out Blueprint for Enterprise Data Precision...",
+      "linkedin_urn": "urn:li:share:error_1797500866",
+      "meta_id": "105656909238175_1039025382573799",
+      "instagram_id": "17985920553152430"
     }
   ]
 }
