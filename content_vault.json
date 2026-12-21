@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-12-20T09:24:16.711955+00:00"
+    "last_updated": "2026-12-21T10:32:47.010604+00:00"
   },
-  "current_day": 154,
+  "current_day": 195,
   "completed_days": [
     {
       "day_number": 1,
@@ -605,6 +605,16 @@
       "day_number": 153,
       "topic": "Meta CAPI Signal Resilience: Building an sGTM Dead-Letter Queue (DLQ) & Redis Retry Engine to Neutralize 5xx Payload Losses",
       "timestamp": "2026-12-20T09:24:16.711942+00:00"
+    },
+    {
+      "day_number": 194,
+      "topic": "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision (Volume 35)",
+      "timestamp": "2026-12-21T10:32:47.009239+00:00"
+    },
+    {
+      "day_number": 194,
+      "topic": "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision (Volume 35)",
+      "timestamp": "2026-12-21T10:32:47.010599+00:00"
     }
   ],
   "past_topics": [
@@ -665,7 +675,8 @@
     "TikTok Events API & Snap CAPI: Unified Fan-Out Blueprint for Enterprise Data Precision (Volume 29)",
     "🚀 Meta CAPI CRM Offline Signal Pipeline: Real-Time Webhook Engine for Dynamic Lead Stage Bidding Optimization",
     "Edge Redis Payload Hydration Engine: Automating Zero-Client PII Injection for Meta CAPI",
-    "Meta CAPI Signal Resilience: Building an sGTM Dead-Letter Queue (DLQ) & Redis Retry Engine to Neutralize 5xx Payload Losses"
+    "Meta CAPI Signal Resilience: Building an sGTM Dead-Letter Queue (DLQ) & Redis Retry Engine to Neutralize 5xx Payload Losses",
+    "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision (Volume 35)"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -719,7 +730,8 @@
     "High-Ticket CRM-to-Meta CAPI Pipeline: Eliminating Low-Quality Lead Bidding via Downstream...",
     "Meta CAPI + CRM Real-Time Signal Pipeline",
     "Edge Redis Payload Hydration Engine",
-    "Neutralize Meta CAPI 5xx Payload Losses"
+    "Neutralize Meta CAPI 5xx Payload Losses",
+    "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision..."
   ],
   "burned_angles": [
     "Why Mainstream Inbound Lead Forms Are Burning SaaS Cash"
@@ -1255,6 +1267,16 @@
       "linkedin_urn": "urn:li:share:error_1797758610",
       "meta_id": "105656909238175_1042065852269752",
       "instagram_id": "18132856258857497"
+    },
+    {
+      "post_id": "POST_194_1797849167",
+      "timestamp": "2026-12-21T10:32:47.009254+00:00",
+      "day_number": 194,
+      "topic": "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision (Volume 35)",
+      "hook_used": "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision...",
+      "linkedin_urn": "urn:li:share:error_1797849121",
+      "meta_id": "105656909238175_1043095032166834",
+      "instagram_id": "18118092554142289"
     }
   ]
 }
