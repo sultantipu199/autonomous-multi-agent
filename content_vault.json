@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-12-22T10:12:25.712108+00:00"
+    "last_updated": "2026-12-23T09:59:10.860985+00:00"
   },
-  "current_day": 236,
+  "current_day": 257,
   "completed_days": [
     {
       "day_number": 1,
@@ -625,6 +625,16 @@
       "day_number": 235,
       "topic": "Google Consent Mode V2 & DMA: Cookieless Pings Blueprint for Enterprise Data Precision (Volume 40)",
       "timestamp": "2026-12-22T10:12:25.712101+00:00"
+    },
+    {
+      "day_number": 256,
+      "topic": "iOS 17 Link Tracking Protection Neutralization: Rebuilding Stripped gclid & fbclid Signals via sGTM First-Party Session Hydration",
+      "timestamp": "2026-12-23T09:59:10.859314+00:00"
+    },
+    {
+      "day_number": 256,
+      "topic": "iOS 17 Link Tracking Protection Neutralization: Rebuilding Stripped gclid & fbclid Signals via sGTM First-Party Session Hydration",
+      "timestamp": "2026-12-23T09:59:10.860978+00:00"
     }
   ],
   "past_topics": [
@@ -687,7 +697,8 @@
     "Edge Redis Payload Hydration Engine: Automating Zero-Client PII Injection for Meta CAPI",
     "Meta CAPI Signal Resilience: Building an sGTM Dead-Letter Queue (DLQ) & Redis Retry Engine to Neutralize 5xx Payload Losses",
     "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision (Volume 35)",
-    "Google Consent Mode V2 & DMA: Cookieless Pings Blueprint for Enterprise Data Precision (Volume 40)"
+    "Google Consent Mode V2 & DMA: Cookieless Pings Blueprint for Enterprise Data Precision (Volume 40)",
+    "iOS 17 Link Tracking Protection Neutralization: Rebuilding Stripped gclid & fbclid Signals via sGTM First-Party Session Hydration"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -742,7 +753,8 @@
     "Meta CAPI + CRM Real-Time Signal Pipeline",
     "Edge Redis Payload Hydration Engine",
     "Neutralize Meta CAPI 5xx Payload Losses",
-    "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision..."
+    "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision...",
+    "iOS 17 Link Tracking Protection Neutralization: Rebuilding Stripped gclid & fbclid Signals..."
   ],
   "burned_angles": [
     "Why Mainstream Inbound Lead Forms Are Burning SaaS Cash"
@@ -1298,6 +1310,16 @@
       "linkedin_urn": "urn:li:share:error_1797934289",
       "meta_id": "105656909238175_1044084275401243",
       "instagram_id": "17921937051560980"
+    },
+    {
+      "post_id": "POST_256_1798019950",
+      "timestamp": "2026-12-23T09:59:10.859330+00:00",
+      "day_number": 256,
+      "topic": "iOS 17 Link Tracking Protection Neutralization: Rebuilding Stripped gclid & fbclid Signals via sGTM First-Party Session Hydration",
+      "hook_used": "iOS 17 Link Tracking Protection Neutralization: Rebuilding Stripped gclid & fbclid Signals...",
+      "linkedin_urn": "urn:li:share:error_1798019901",
+      "meta_id": "105656909238175_1045127041963633",
+      "instagram_id": "18515801764102011"
     }
   ]
 }
