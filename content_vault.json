@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-12-24T10:19:38.272574+00:00"
+    "last_updated": "2026-12-25T10:28:18.019690+00:00"
   },
-  "current_day": 258,
+  "current_day": 259,
   "completed_days": [
     {
       "day_number": 1,
@@ -645,6 +645,16 @@
       "day_number": 257,
       "topic": "High-Ticket CRM Offline Conversion Import (OCI) Engine: Architecting Automated GBRAID/WBRAID Data Pipelines for 90-Day Conversion Cycles",
       "timestamp": "2026-12-24T10:19:38.272569+00:00"
+    },
+    {
+      "day_number": 258,
+      "topic": "🚀 Google Ads GBRAID & WBRAID Attribution Recovery Engine: sGTM Cookie-to-Header Injection for iOS Smart Bidding",
+      "timestamp": "2026-12-25T10:28:18.017823+00:00"
+    },
+    {
+      "day_number": 258,
+      "topic": "🚀 Google Ads GBRAID & WBRAID Attribution Recovery Engine: sGTM Cookie-to-Header Injection for iOS Smart Bidding",
+      "timestamp": "2026-12-25T10:28:18.019683+00:00"
     }
   ],
   "past_topics": [
@@ -709,7 +719,8 @@
     "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision (Volume 35)",
     "Google Consent Mode V2 & DMA: Cookieless Pings Blueprint for Enterprise Data Precision (Volume 40)",
     "iOS 17 Link Tracking Protection Neutralization: Rebuilding Stripped gclid & fbclid Signals via sGTM First-Party Session Hydration",
-    "High-Ticket CRM Offline Conversion Import (OCI) Engine: Architecting Automated GBRAID/WBRAID Data Pipelines for 90-Day Conversion Cycles"
+    "High-Ticket CRM Offline Conversion Import (OCI) Engine: Architecting Automated GBRAID/WBRAID Data Pipelines for 90-Day Conversion Cycles",
+    "🚀 Google Ads GBRAID & WBRAID Attribution Recovery Engine: sGTM Cookie-to-Header Injection for iOS Smart Bidding"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -766,7 +777,8 @@
     "Neutralize Meta CAPI 5xx Payload Losses",
     "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision...",
     "iOS 17 Link Tracking Protection Neutralization: Rebuilding Stripped gclid & fbclid Signals...",
-    "High-Ticket CRM Offline Conversion Import Engine"
+    "High-Ticket CRM Offline Conversion Import Engine",
+    "Google Ads GBRAID/WBRAID Recovery Engine"
   ],
   "burned_angles": [
     "Why Mainstream Inbound Lead Forms Are Burning SaaS Cash"
@@ -1342,6 +1354,16 @@
       "linkedin_urn": "urn:li:share:error_1798107540",
       "meta_id": "105656909238175_1046160185193652",
       "instagram_id": "18064901402652555"
+    },
+    {
+      "post_id": "POST_258_1798194498",
+      "timestamp": "2026-12-25T10:28:18.017837+00:00",
+      "day_number": 258,
+      "topic": "🚀 Google Ads GBRAID & WBRAID Attribution Recovery Engine: sGTM Cookie-to-Header Injection for iOS Smart Bidding",
+      "hook_used": "Google Ads GBRAID/WBRAID Recovery Engine",
+      "linkedin_urn": "urn:li:share:error_1798194455",
+      "meta_id": "105656909238175_1047262471750090",
+      "instagram_id": "17960804829039130"
     }
   ]
 }
