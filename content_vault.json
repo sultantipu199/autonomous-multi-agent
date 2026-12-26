@@ -2,9 +2,9 @@
   "metadata": {
     "version": "1.0",
     "persona": "Tipu Sultan | AI & Data-Driven Growth Architect",
-    "last_updated": "2026-12-25T10:28:18.019690+00:00"
+    "last_updated": "2026-12-26T10:00:19.974825+00:00"
   },
-  "current_day": 259,
+  "current_day": 261,
   "completed_days": [
     {
       "day_number": 1,
@@ -655,6 +655,16 @@
       "day_number": 258,
       "topic": "🚀 Google Ads GBRAID & WBRAID Attribution Recovery Engine: sGTM Cookie-to-Header Injection for iOS Smart Bidding",
       "timestamp": "2026-12-25T10:28:18.019683+00:00"
+    },
+    {
+      "day_number": 260,
+      "topic": "⚡ Meta CAPI High-Concurrency Infrastructure: Preventing 429 Throttle Drops with a Redis-Backed sGTM Queue Engine",
+      "timestamp": "2026-12-26T10:00:19.972795+00:00"
+    },
+    {
+      "day_number": 260,
+      "topic": "⚡ Meta CAPI High-Concurrency Infrastructure: Preventing 429 Throttle Drops with a Redis-Backed sGTM Queue Engine",
+      "timestamp": "2026-12-26T10:00:19.974815+00:00"
     }
   ],
   "past_topics": [
@@ -720,7 +730,8 @@
     "Google Consent Mode V2 & DMA: Cookieless Pings Blueprint for Enterprise Data Precision (Volume 40)",
     "iOS 17 Link Tracking Protection Neutralization: Rebuilding Stripped gclid & fbclid Signals via sGTM First-Party Session Hydration",
     "High-Ticket CRM Offline Conversion Import (OCI) Engine: Architecting Automated GBRAID/WBRAID Data Pipelines for 90-Day Conversion Cycles",
-    "🚀 Google Ads GBRAID & WBRAID Attribution Recovery Engine: sGTM Cookie-to-Header Injection for iOS Smart Bidding"
+    "🚀 Google Ads GBRAID & WBRAID Attribution Recovery Engine: sGTM Cookie-to-Header Injection for iOS Smart Bidding",
+    "⚡ Meta CAPI High-Concurrency Infrastructure: Preventing 429 Throttle Drops with a Redis-Backed sGTM Queue Engine"
   ],
   "past_hooks": [
     "আপনার B2B ওয়েবসাইটে আসা ৯৭% হাই-ইনটেন্ট ডিসিশন-মেকার কখনো ফর্ম ফিলাপ করে না—তারা চুপচাপ আপনার প্রাইসিং পেজ দেখে বের হয়ে যায়।",
@@ -778,7 +789,8 @@
     "AWS ECS / Cloud Run sGTM: Container Proxying Blueprint for Enterprise Data Precision...",
     "iOS 17 Link Tracking Protection Neutralization: Rebuilding Stripped gclid & fbclid Signals...",
     "High-Ticket CRM Offline Conversion Import Engine",
-    "Google Ads GBRAID/WBRAID Recovery Engine"
+    "Google Ads GBRAID/WBRAID Recovery Engine",
+    "Preventing Meta CAPI 429 Drops at Scale"
   ],
   "burned_angles": [
     "Why Mainstream Inbound Lead Forms Are Burning SaaS Cash"
@@ -1364,6 +1376,16 @@
       "linkedin_urn": "urn:li:share:error_1798194455",
       "meta_id": "105656909238175_1047262471750090",
       "instagram_id": "17960804829039130"
+    },
+    {
+      "post_id": "POST_260_1798279219",
+      "timestamp": "2026-12-26T10:00:19.972815+00:00",
+      "day_number": 260,
+      "topic": "⚡ Meta CAPI High-Concurrency Infrastructure: Preventing 429 Throttle Drops with a Redis-Backed sGTM Queue Engine",
+      "hook_used": "Preventing Meta CAPI 429 Drops at Scale",
+      "linkedin_urn": "urn:li:share:error_1798279174",
+      "meta_id": "105656909238175_1048302278312776",
+      "instagram_id": "17970185226248654"
     }
   ]
 }
